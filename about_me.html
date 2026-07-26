@@ -5,22 +5,24 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Ethan Cho Photography Portfolio</title>
 
+    <!-- Third-Party Icons & CSS -->
     <link
       href="https://cdn.jsdelivr.net/npm/remixicon@4.9.0/fonts/remixicon.css"
       rel="stylesheet"
     />
-
     <link rel="stylesheet" href="styles.css" />
 
+    <!-- Google Fonts -->
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link
-      href="https://fonts.googleapis.com/css2?family=Manrope:wght@200..800&family=Noto+Serif+Display:ital,wght@0,100..900;1,100..900&family=Original+Surfer&family=Playfair+Display:ital,wght@0,400..900;1,400..900&display=swap"
+      href="https://fonts.googleapis.com/css2?family=Ephesis&family=Manrope:wght@200..800&family=Noto+Serif+Display:ital,wght@0,100..900;1,100..900&family=Original+Surfer&family=Playfair+Display:ital,wght@0,400..900;1,400..900&display=swap"
       rel="stylesheet"
     />
   </head>
 
   <body>
+    <!-- Header / Navigation -->
     <header class="header" id="about_me__header">
       <nav id="navbar">
         <div class="nav__header">
@@ -41,6 +43,7 @@
             <i class="ri-menu-line"></i>
           </div>
         </div>
+
         <ul class="nav__links" id="nav-links">
           <li><a href="index.html">HOME</a></li>
           <li><a href="about_me.html">ABOUT ME</a></li>
@@ -58,16 +61,102 @@
           <li><a href="contact.html">CONTACT</a></li>
         </ul>
       </nav>
+
       <div class="header__content" id="about_me__header__content">
         <h1 class="main__title">ABOUT ME</h1>
         <h2 class="main__subtitle">자기 소개</h2>
       </div>
     </header>
 
-    <main></main>
+    <!-- Main Content -->
+    <main>
+      <section class="two__column">
+        <!-- Left Column: Photo Showcase -->
+        <div class="column_one">
+          <div class="intro__image">
+            <img
+              src="assets/about-me/bulguksa-self.jpeg"
+              alt="Ethan Cho at Bulguksa Temple"
+            />
+          </div>
 
+          <div class="side_by_side_photos">
+            <img
+              src="assets/about-me/oceanarium-self.jpeg"
+              alt="Ethan Cho at the Oceanarium"
+            />
+            <img
+              src="assets/about-me/statefair-self.jpeg"
+              alt="Ethan Cho at the State Fair"
+            />
+          </div>
+        </div>
+
+        <!-- Right Column: Bio & Fast Facts -->
+        <div class="column_two" id="about_me">
+          <div class="intro__content">
+            <h1>Hi, I'm Ethan</h1>
+            <!-- <img id="quagsire_img" src="assets/about-me/quagsire.png" alt="Quagsire" /> -->
+            <h2>Seoul, South Korea &amp; Durham, North Carolina</h2>
+            <p>
+              As a student at Duke University who grew up in Korea, I've always
+              been interested in capturing diverse cultures and natural
+              environments. While I don't travel often, visiting new places like
+              Singapore, Japan, New York, and California give me the opportunity
+              to explore somewhere new and challenge myself with an unfamiliar
+              canvas.
+            </p>
+          </div>
+
+          <div id="fast_facts_content">
+            <h2>FAST FACTS</h2>
+            <div id="fast_facts_text">
+              <p><strong>Hometown:</strong> Seoul, South Korea</p>
+              <p>
+                <strong>School:</strong>
+                <a
+                  href="https://www.linkedin.com/in/ethancho05/"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  >Duke University, Class of 2028</a
+                >
+              </p>
+              <p>
+                <strong>Major:</strong> Computer Science, Statistics (Minor:
+                Environmental Science)
+              </p>
+              <p>
+                <strong>Hobbies:</strong> Gaming, Cooking, K-Pop Dance, Piano,
+                Exploring
+              </p>
+
+              <hr />
+
+              <p><strong>Model:</strong> Canon R6</p>
+              <p>
+                <strong>Favorite Photography Styles:</strong> Landscape, Street,
+                Portrait
+              </p>
+              <p><strong>Memory Cards Owned:</strong> 12 and counting</p>
+              <p><strong>First Camera:</strong> iPod or Nintendo 3DS (lol)</p>
+              <p><strong>First REAL Camera:</strong> Canon EOS 60D</p>
+              <p>
+                <strong>Guilty Pleasure:</strong> Staring at my portfolio for
+                hours
+              </p>
+            </div>
+          </div>
+
+          <div class="clients_callout">
+            <h2>CLIENTS</h2>
+            <a href="clients.html" class="button">LEARN MORE</a>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- Scripts -->
     <script src="https://unpkg.com/scrollreveal"></script>
-
     <script src="main.js"></script>
   </body>
 </html>
