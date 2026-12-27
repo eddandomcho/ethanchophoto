@@ -328,8 +328,7 @@ nav.hide {
 
 .intro__image img {
   width: 100%;
-  padding: 3rem;
-  padding-right: 0;
+  padding: 2rem;
 }
 
 .intro__content {
@@ -403,7 +402,7 @@ nav.hide {
   display: flex;
   gap: 1.5rem;
   width: 100%;
-  padding-left: 3rem;
+  padding: 2rem;
 }
 
 .side_by_side_photos img {
@@ -485,6 +484,10 @@ nav.hide {
 #client__tile__content__gardens,
 #client__tile__content__chronicle {
   width: 300px;
+}
+
+.clients_callout p {
+  margin: 1rem;
 }
 
 /* ==========================================================================
